@@ -1,0 +1,21 @@
+{
+  "name": "itsd85-cicd-lab",
+  "version": "1.0.0",
+  "description": "ITSD 85 Lab: automated CI/CD from local dev to GitHub to a deployment server",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test",
+    "lint": "eslint ."
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0"
+  }
+}
